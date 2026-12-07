@@ -83,12 +83,12 @@ Implemented `std::format` support for XAD's automatic differentiation types.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahashaf&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahashaf&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/github-stats-dark.svg"/>
+  <img width="48%" src="./profile/github-stats.svg" alt="GitHub statistics"/>
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahashaf&layout=compact&theme=github_dark&hide_border=true"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahashaf&layout=compact&theme=default&hide_border=true" alt="Top languages"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg"/>
+  <img width="40%" src="./profile/top-langs.svg" alt="Top languages"/>
 </picture>
 
 <br/>
